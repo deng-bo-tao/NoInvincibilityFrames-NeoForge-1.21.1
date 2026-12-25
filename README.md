@@ -13,6 +13,10 @@
 - License: MIT
 - Download: [release/noinvincibilityframes-neoforge-1.21.1-1.1.0.jar](release/noinvincibilityframes-neoforge-1.21.1-1.1.0.jar)
 
+## Originality / 原创声明
+
+**No Invincibility Frames (无无敌帧)** is an original project by **deng-bo-tao** (GitHub: [@deng-bo-tao](https://github.com/deng-bo-tao)), first created on 2026-12-25. It is not a fork or repackaged copy of another mod; the earlier 1.0.0 release *Rust IFrames* was the author's own earlier version. No third-party mod code or assets are bundled; optional TACZ compatibility only uses the public `tacz:bullet*` damage-type identifiers. The full bilingual statement is in [ORIGINALITY.md](ORIGINALITY.md).
+
 ## Features
 
 - **Player melee / player-attributed damage** (`minecraft:player_attack`): bypasses existing hurt cooldown and leaves no invulnerability frames.

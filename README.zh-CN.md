@@ -13,6 +13,10 @@
 - 开源协议：MIT
 - 下载：[release/noinvincibilityframes-neoforge-1.21.1-1.1.0.jar](release/noinvincibilityframes-neoforge-1.21.1-1.1.0.jar)
 
+## 原创声明
+
+**无无敌帧（No Invincibility Frames）** 是 **deng-bo-tao**（GitHub: [@deng-bo-tao](https://github.com/deng-bo-tao)）于 2026-12-25 首次创建的原创项目，不是其他模组的 fork 或重新打包复制。1.0.0 的旧名称 *Rust IFrames* 是本人同一项目的早期版本。项目不包含其他模组的代码或资源；可选的 TACZ 兼容只使用公开的 `tacz:bullet*` 伤害类型 ID。完整的中英文声明见 [ORIGINALITY.md](ORIGINALITY.md)。
+
 ## 功能
 
 - **玩家近战 / 玩家归属攻击**（`minecraft:player_attack`）：无视已有受击冷却，命中后不留无敌帧。
