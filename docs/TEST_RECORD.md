@@ -108,17 +108,19 @@ The zombie's 2 armor points make `player_attack` / `tacz:bullet` deal 4.92 per h
 
 Config evidence logs: `docs/test-evidence/server-post20-1.1.0.log`, `docs/test-evidence/server-alldamage-1.1.0.log`.
 
-## 4. Client
+## 4. Client (1.1.0, full 78+ mod instance)
 
-The earlier 1.0.0 build (same event/config code, previous name Rust IFrames) started on the full 78+ mod client; its log contained:
+After 1.1.0 was installed into the main NeoForge instance, the client was restarted at 16:45 local time and loaded the renamed jar together with the full 78+ mod pack. `logs/latest.log` (`docs/test-evidence/client-1.1.0-startup.txt`):
 
 ```
-[modloading-worker-0/INFO] [com.rustiframes.RustIFrames/]: [Rust IFrames] Native core loaded=true (loaded) ; config=COMMON ; Mods screen config screen=true
+[2512月2026 16:45:33.000] [main/INFO] [...ModDiscoverer/SCAN]: Found mod file "noinvincibilityframes-neoforge-1.21.1-1.1.0.jar" ...
+		No Invincibility Frames 1.1.0 (noinvincibilityframes)
+[2512月2026 16:45:41.918] [modloading-worker-0/INFO] [com.noinvincibilityframes.NoInvincibilityFrames/]: [No Invincibility Frames] Native core loaded=true (loaded) ; config=COMMON ; Mods screen config screen=true
 ```
 
-1.1.0 renamed the mod id, Java package, native symbols and config file name, then passed the dedicated-server JNI + behavior tests above. Config-screen registration remains `IConfigScreenFactory → ConfigurationScreen` and the client branch is unchanged. The 1.1.0 full client was not launched again (the client was in use during this verification, so no further UI actions were attempted).
+No WARN/ERROR lines mentioning the mod were present. The new config file `config/noinvincibilityframes-common.toml` was generated with all defaults, and the native DLL was extracted to `config/noinvincibilityframes/native/no_invincibility_frames_core-1.1.0.dll`. The earlier 1.0.0 build (previous name) had also started on the same full client.
 
-**Config screen**: labels/tooltips come from `assets/noinvincibilityframes/lang/zh_cn.json` and `en_us.json`. Automated UI click/screenshot verification was not performed (CUA access to the Java process timed out); config values were proven effective through server restarts and the `/damage` tests above.
+**Config screen**: the client log above confirms that the screen factory was registered (`Mods screen config screen=true`); labels/tooltips come from `assets/noinvincibilityframes/lang/zh_cn.json` and `en_us.json`. Automated UI click/screenshot verification was not performed (CUA access to the Java process timed out); config values were proven effective through server restarts and the `/damage` tests above.
 
 ## 5. Rename regression checks
 

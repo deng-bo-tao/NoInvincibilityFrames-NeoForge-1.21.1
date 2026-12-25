@@ -89,7 +89,7 @@ Other verification:
 - `cargo test` in `rust-core`: **6 passed** (rule selection, toggles, TACZ prefix, post-tick clamping).
 - Standalone JNI harness: DLL loads (ABI 10000); `tacz:bullet` sets a Java object's `invulnerableTime` from 20 to 0; non-matching `minecraft:fall` leaves it at 20; `player_attack` on a player, `affect_players`, and post ticks return the expected values (`JNI_HARNESS_OK`).
 - Server log: `No Invincibility Frames 1.1.0 (noinvincibilityframes)` and `Native core loaded=true (loaded) ; config=COMMON`.
-- The initial 1.0.0 build (same event/config logic, previous name) also started on the full 78+ mod client with `Mods screen config screen=true`. The 1.1.0 dedicated-server run above confirms the renamed package and native symbols; its configuration values were re-tested after restart.
+- The 1.1.0 client was started on the full 78+ mod instance after the rename. `logs/latest.log` shows `Found mod file "noinvincibilityframes-neoforge-1.21.1-1.1.0.jar"`, `No Invincibility Frames 1.1.0 (noinvincibilityframes)` and `Native core loaded=true (loaded) ; config=COMMON ; Mods screen config screen=true`; no WARN/ERROR lines mention the mod. The new `config/noinvincibilityframes-common.toml` was generated with defaults, and the DLL was extracted to `config/noinvincibilityframes/native/no_invincibility_frames_core-1.1.0.dll`. (The earlier 1.0.0 build had also started on the same full client.)
 
 Full evidence: [docs/TEST_RECORD.md](docs/TEST_RECORD.md) · raw RCON output: [docs/test-evidence/rcon-test-results-1.1.0.txt](docs/test-evidence/rcon-test-results-1.1.0.txt) · JNI output: [docs/test-evidence/jni-harness-output.txt](docs/test-evidence/jni-harness-output.txt)
 

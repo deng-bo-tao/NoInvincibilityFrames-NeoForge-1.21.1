@@ -89,7 +89,7 @@ NeoForge 21.1 中，`LivingEntity.hurt` 会在原版无敌帧检查之前触发 
 - `rust-core` 的 `cargo test`：**6 项全部通过**（规则选择、开关、TACZ 前缀、post ticks 钳制）。
 - 独立 JNI harness：DLL 加载成功（ABI 10000）；`tacz:bullet` 命中时 Java 对象的 `invulnerableTime` 从 20 变成 0，非匹配的 `minecraft:fall` 保持 20；玩家目标、`affect_players`、post ticks 返回值均正确（`JNI_HARNESS_OK`）。
 - 专用服日志：`No Invincibility Frames 1.1.0 (noinvincibilityframes)`、`Native core loaded=true (loaded) ; config=COMMON`。
-- 1.0.0 的旧构建（相同事件与配置代码，仅旧名字）在完整 78+ 模组客户端上启动成功，日志含 `Mods screen config screen=true`。1.1.0 的专用服测试则验证了重命名后的 Java 包和原生符号；配置项也通过重启服务器后再次测试。
+- 重命名并安装后，1.1.0 在完整 78+ 模组主实例客户端上启动成功：`logs/latest.log` 含 `Found mod file "noinvincibilityframes-neoforge-1.21.1-1.1.0.jar"`、`No Invincibility Frames 1.1.0 (noinvincibilityframes)` 以及 `Native core loaded=true (loaded) ; config=COMMON ; Mods screen config screen=true`；没有提到本模组的 WARN/ERROR 行。新的 `config/noinvincibilityframes-common.toml` 已按默认值生成，DLL 解压到 `config/noinvincibilityframes/native/no_invincibility_frames_core-1.1.0.dll`。（此前的 1.0.0 构建也曾在同一完整客户端启动成功。）
 
 完整记录：[docs/测试记录.md](docs/测试记录.md) · RCON 原始输出：[docs/test-evidence/rcon-test-results-1.1.0.txt](docs/test-evidence/rcon-test-results-1.1.0.txt) · JNI 输出：[docs/test-evidence/jni-harness-output.txt](docs/test-evidence/jni-harness-output.txt)
 

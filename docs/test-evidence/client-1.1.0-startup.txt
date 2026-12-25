@@ -1,0 +1,3 @@
+﻿[2512月2026 16:45:33.000] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "noinvincibilityframes-neoforge-1.21.1-1.1.0.jar" [locator: {mods folder locator at E:\mc\.minecraft\versions\1.21.1-NeoForge_21.1.268\mods}, reader: mod manifest]
+		No Invincibility Frames 1.1.0 (noinvincibilityframes)
+[2512月2026 16:45:41.918] [modloading-worker-0/INFO] [com.noinvincibilityframes.NoInvincibilityFrames/]: [No Invincibility Frames] Native core loaded=true (loaded) ; config=COMMON ; Mods screen config screen=true
