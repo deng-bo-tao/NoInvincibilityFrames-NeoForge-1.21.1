@@ -51,7 +51,7 @@ Rust DLL 会解压到 `config/noinvincibilityframes/native/no_invincibility_fram
 
 - 配置界面标签与提示：`assets/noinvincibilityframes/lang/zh_cn.json`、`en_us.json`。
 - 文档：中文（本文件）与 [English README](README.md)。
-- 宣传图：中文 [promo-zh_CN.png](promo/promo-zh_CN.png) 与英文 [promo-en_US.png](promo/promo-en_US.png)。
+- 宣传图：中文 [promo-zh_CN.png](promo/promo-zh_CN.png) 与英文 [promo-en_US.png](promo/promo-en_US.png)；16:10 的 MC百科封面：中文 [cover-16x10-zh_CN.png](promo/cover-16x10-zh_CN.png) 与英文 [cover-16x10-en_US.png](promo/cover-16x10-en_US.png)。
 - NeoForge 21.1 的模组列表会把 `displayName` 按字面显示，因此游戏内列表中的名字在两种语言下都是英文名 **No Invincibility Frames**；**无无敌帧** 是本模组的中文名，用于中文 README、MC百科条目与中文宣传图。
 
 ## 实现原理

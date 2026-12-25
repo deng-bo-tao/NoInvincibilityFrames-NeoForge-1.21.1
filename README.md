@@ -51,7 +51,7 @@ Matched damage sources always bypass the existing cooldown (Rust clears `invulne
 
 - `assets/noinvincibilityframes/lang/en_us.json` and `zh_cn.json` contain all config labels and tooltips.
 - README is available in English (this file) and [Chinese](README.zh-CN.md).
-- Promotional images: [English](promo/promo-en_US.png) and [Chinese](promo/promo-zh_CN.png).
+- Promotional images: [English](promo/promo-en_US.png) and [Chinese](promo/promo-zh_CN.png); 16:10 MC百科 covers: [English](promo/cover-16x10-en_US.png) and [Chinese](promo/cover-16x10-zh_CN.png).
 - NeoForge 21.1's Mods list renders the metadata `displayName` literally, so the in-game list shows the English name **No Invincibility Frames** in both languages. **无无敌帧** is the Chinese name used in the Chinese README, the MC百科 entry and the Chinese promo image.
 
 ## How it works
