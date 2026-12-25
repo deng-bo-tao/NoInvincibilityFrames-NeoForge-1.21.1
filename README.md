@@ -136,7 +136,9 @@ tests/jni-harness/         Standalone JNI (same class name) test harness
 ## Links
 
 - GitHub: https://github.com/deng-bo-tao/NoInvincibilityFrames-NeoForge-1.21.1
+- GitHub Release v1.1.0: https://github.com/deng-bo-tao/NoInvincibilityFrames-NeoForge-1.21.1/releases/tag/v1.1.0
 - MC百科 (Chinese Minecraft encyclopedia): https://www.mcmod.cn/ — submission entry uses the Chinese name **无无敌帧** / English name **No Invincibility Frames**
+- MC百科 submission pack (Chinese): [docs/MCMOD_SUBMISSION.md](docs/MCMOD_SUBMISSION.md)
 - Source of truth for test data: [docs/test-results.json](docs/test-results.json)
 
 ## License

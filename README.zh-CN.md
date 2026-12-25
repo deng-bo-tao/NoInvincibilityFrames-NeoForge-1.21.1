@@ -136,7 +136,9 @@ tests/jni-harness/         独立 JNI 测试 harness（同名类）
 ## 链接
 
 - GitHub：https://github.com/deng-bo-tao/NoInvincibilityFrames-NeoForge-1.21.1
+- GitHub Release v1.1.0：https://github.com/deng-bo-tao/NoInvincibilityFrames-NeoForge-1.21.1/releases/tag/v1.1.0
 - MC百科：https://www.mcmod.cn/ — 收录条目中文名 **无无敌帧**，英文名 **No Invincibility Frames**
+- MC百科投稿材料（中文）：[docs/MCMOD_SUBMISSION.md](docs/MCMOD_SUBMISSION.md)
 - 实测数据源：[docs/test-results.json](docs/test-results.json)
 
 ## 许可证
