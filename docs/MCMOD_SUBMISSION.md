@@ -10,7 +10,7 @@
 - 别称/搜索词：无无敌帧, No Invincibility Frames, No Invincibility-Frames, noinvincibilityframes
 - Mod ID：`noinvincibilityframes`
 - 作者：deng-bo-tao
-- 原创声明：**本人 deng-bo-tao 原创开发**；本项目（含 Rust 原生核心、JNI 桥接、NeoForge 接入、数据宣传图与文档）为原创作品，不是其他模组的 fork、反编译复制或重新打包移植；1.0.0 的 Rust IFrames 是本人同一项目的早期版本；不包含其他模组代码或资源，可选的 TACZ 兼容只使用公开的 `tacz:bullet*` 伤害类型 ID。详见仓库 ORIGINALITY.md（ https://github.com/deng-bo-tao/NoInvincibilityFrames-NeoForge-1.21.1/blob/main/ORIGINALITY.md ）。
+- 原创声明：**本人 deng-bo-tao 原创开发**；本项目（含 Rust 原生核心、JNI 桥接、NeoForge 接入、数据宣传图与文档）为原创作品，不是其他模组的 fork、反编译复制或重新打包移植；不包含其他模组代码或资源，可选的 TACZ 兼容只使用公开的 `tacz:bullet*` 伤害类型 ID。1.0.0 的 Rust IFrames 是本人同一项目的早期本地版本，**未单独公开**（公共 Git 历史从 1.1.0 开始，首个提交 `d487455` 已是 1.1.0 全量内容；公开历史本身不能核实 1.0.0）。原始 1.0.0 jar 已作为存档保存在仓库 `history/rustiframes-1.0.0/`（SHA-256 `1FCF86EF5CA2AF07C7309C8DE9F269BC065887B5DB39F8E47F4133686D56BF58`）。完整中英文原创声明见 https://github.com/deng-bo-tao/NoInvincibilityFrames-NeoForge-1.21.1/blob/main/ORIGINALITY.md 。
 - 版本：`1.1.0`
 - 开源协议：MIT
 - 语言：English / 简体中文
@@ -38,7 +38,7 @@
 
 ## 详细简介（中文，可直接粘贴）
 
-无无敌帧（No Invincibility Frames）是由 **deng-bo-tao 原创开发**的、面向 Minecraft 1.21.1 / NeoForge 21.1.268 的受击无敌帧控制模组。规则判断与无敌帧清除由 Rust 原生核心（cdylib + JNI）完成，Java 层只负责接入 NeoForge 的事件与配置界面。本项目不是其他模组的 fork、反编译复制或重新打包移植；不包含其他模组的代码或资源（TACZ 兼容仅匹配公开的伤害类型 ID）。
+无无敌帧（No Invincibility Frames）是由 **deng-bo-tao 原创开发**的、面向 Minecraft 1.21.1 / NeoForge 21.1.268 的受击无敌帧控制模组。规则判断与无敌帧清除由 Rust 原生核心（cdylib + JNI）完成，Java 层只负责接入 NeoForge 的事件与配置界面。本项目不是其他模组的 fork、反编译复制或重新打包移植；不包含其他模组的代码或资源（TACZ 兼容仅匹配公开的伤害类型 ID）。本项目的公开 Git 历史从 1.1.0 的初始提交 `d487455` 开始；更早的 1.0.0（当时名为 Rust IFrames）是本地、未单独公开的早期版本，原 1.0.0 jar 存档于仓库 `history/rustiframes-1.0.0/`，公开 Git 历史本身不能独立核实它。
 
 默认配置下，玩家近战 / 玩家归属攻击（`minecraft:player_attack`）以及全部 TACZ 枪械子弹伤害（`tacz:bullet`、`tacz:bullet_ignore_armor`、`tacz:bullet_void`、`tacz:bullet_void_ignore_armor`）会无视已有受击冷却，并在命中后不留下受击无敌帧；同一 tick 内的连续命中可以全部结算。其他未被选中的伤害（例如原版摔落伤害）仍保留原版无敌帧。
 

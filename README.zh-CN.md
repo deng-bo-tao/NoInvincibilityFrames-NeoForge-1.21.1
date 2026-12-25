@@ -15,7 +15,7 @@
 
 ## 原创声明
 
-**无无敌帧（No Invincibility Frames）** 是 **deng-bo-tao**（GitHub: [@deng-bo-tao](https://github.com/deng-bo-tao)）于 2026-12-25 首次创建的原创项目，不是其他模组的 fork 或重新打包复制。1.0.0 的旧名称 *Rust IFrames* 是本人同一项目的早期版本。项目不包含其他模组的代码或资源；可选的 TACZ 兼容只使用公开的 `tacz:bullet*` 伤害类型 ID。完整的中英文声明见 [ORIGINALITY.md](ORIGINALITY.md)。
+**无无敌帧（No Invincibility Frames）** 是 **deng-bo-tao**（GitHub: [@deng-bo-tao](https://github.com/deng-bo-tao)）于 2026-12-25 首次创建的原创项目，不是其他模组的 fork 或重新打包复制。1.0.0 的旧名称 *Rust IFrames* 是本人同一项目的早期版本，但该 1.0.0 **未单独公开**在公共仓库中——公开 Git 历史从 1.1.0（`d487455`）开始。原始 1.0.0 jar 已存档在 [history/rustiframes-1.0.0/](history/rustiframes-1.0.0/)。项目不包含其他模组的代码或资源；可选的 TACZ 兼容只使用公开的 `tacz:bullet*` 伤害类型 ID。完整的中英文声明（包括公开 Git 历史能核实到什么程度）见 [ORIGINALITY.md](ORIGINALITY.md)。
 
 ## 功能
 

@@ -15,7 +15,7 @@
 
 ## Originality / 原创声明
 
-**No Invincibility Frames (无无敌帧)** is an original project by **deng-bo-tao** (GitHub: [@deng-bo-tao](https://github.com/deng-bo-tao)), first created on 2026-12-25. It is not a fork or repackaged copy of another mod; the earlier 1.0.0 release *Rust IFrames* was the author's own earlier version. No third-party mod code or assets are bundled; optional TACZ compatibility only uses the public `tacz:bullet*` damage-type identifiers. The full bilingual statement is in [ORIGINALITY.md](ORIGINALITY.md).
+**No Invincibility Frames (无无敌帧)** is an original project by **deng-bo-tao** (GitHub: [@deng-bo-tao](https://github.com/deng-bo-tao)), first created on 2026-12-25. It is not a fork or repackaged copy of another mod; the earlier local 1.0.0 build *Rust IFrames* was the author's own earlier version, but it was **not separately published** in a public repository — the public Git history starts with 1.1.0 (`d487455`). The original 1.0.0 jar is preserved in [history/rustiframes-1.0.0/](history/rustiframes-1.0.0/). No third-party mod code or assets are bundled; optional TACZ compatibility only uses the public `tacz:bullet*` damage-type identifiers. The full bilingual statement, including the limits of what the Git history can verify, is in [ORIGINALITY.md](ORIGINALITY.md).
 
 ## Features
 

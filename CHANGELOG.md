@@ -10,6 +10,7 @@
 
 ## 1.0.0 — 2026-12-25
 
+- This was a local earlier build named *Rust IFrames* (mod id `rustiframes`), not separately published in a public repository. The first public commit (`d487455`) contains the complete 1.1.0 tree, not 1.0.0. The original 1.0.0 jar is preserved under `history/rustiframes-1.0.0/`.
 - Initial release: Rust native core (`cdylib` via JNI) that clears `invulnerableTime` for selected incoming damage, plus a thin NeoForge 21.1 Java layer.
 - Default scope: `minecraft:player_attack` and TACZ `tacz:bullet*` damage types.
 - NeoForge `ModConfigSpec` + built-in `ConfigurationScreen` via `IConfigScreenFactory`; six config options.
