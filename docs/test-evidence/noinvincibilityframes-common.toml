@@ -1,0 +1,22 @@
+#Master switch for the mod. true = manage invulnerability frames.
+#总开关：true = 启用无敌帧控制。
+enabled = true
+#Cancel invulnerability frames for minecraft:player_attack (melee and player attacks).
+#对 minecraft:player_attack（近战 / 玩家攻击）取消受击无敌帧。
+affect_player_attack = true
+#Cancel invulnerability frames for TACZ gun damage (all tacz:bullet* damage types).
+#对 TACZ 枪械伤害（所有 tacz:bullet* 伤害类型）取消受击无敌帧。
+affect_tacz_guns = true
+#If true, every damage source (mobs, fire, fall, other mods, ...) matches. Overrides the two options above.
+#如果为 true，则所有伤害来源（生物、火焰、摔落、其他模组等）都匹配，并覆盖上面两项。
+affect_all_damage = false
+#If true, the mod also affects player targets. Set false to leave player hurt cooldowns untouched.
+#如果为 true，模组同样作用于玩家目标；设为 false 则不改玩家受击冷却。
+affect_players = true
+#Invulnerability ticks left on the target after a matched hit. 0 = completely cancel. Range 0..20.
+#匹配的伤害命中后，目标保留的无敌帧 tick 数。0 = 完全取消；范围 0..20。
+#Selected damage sources always bypass existing cooldown; this value controls the cooldown left for other damage.
+#被选中的伤害来源始终无视已有冷却；此值控制命中后留给其他伤害的无敌帧。
+# Default: 0
+# Range: 0 ~ 20
+post_hit_invulnerability_ticks = 0

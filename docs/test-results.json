@@ -1,0 +1,65 @@
+{
+  "mod": "No Invincibility Frames",
+  "mod_id": "noinvincibilityframes",
+  "version": "1.1.0",
+  "environment": "Minecraft 1.21.1 / NeoForge 21.1.268 / TACZ NeoForge 1.2.0-hotfix2",
+  "method": "Dedicated server; test function runs the two /damage commands in the same tick on a NoAI zombie with 20 health; health is read via RCON data get.",
+  "results": [
+    {
+      "key": "twice_player_attack",
+      "command": "2 x minecraft:player_attack",
+      "before": 20.0,
+      "after": 10.16,
+      "note_en": "BOTH HITS LAND",
+      "note_zh": "两次都命中",
+      "evidence": "docs/test-evidence/rcon-test-results-1.1.0.txt"
+    },
+    {
+      "key": "player_attack_then_fall",
+      "command": "player_attack -> fall",
+      "before": 20.0,
+      "after": 10.08,
+      "note_en": "NO I-FRAMES LEFT",
+      "note_zh": "没有留下无敌帧",
+      "evidence": "docs/test-evidence/rcon-test-results-1.1.0.txt"
+    },
+    {
+      "key": "fall_then_player_attack",
+      "command": "fall -> player_attack",
+      "before": 20.0,
+      "after": 10.08,
+      "note_en": "BYPASSES EXISTING",
+      "note_zh": "无视已有无敌帧",
+      "evidence": "docs/test-evidence/rcon-test-results-1.1.0.txt"
+    },
+    {
+      "key": "twice_tacz",
+      "command": "2 x tacz:bullet (+TACZ)",
+      "before": 20.0,
+      "after": 10.16,
+      "note_en": "TACZ SUPPORTED",
+      "note_zh": "TACZ 已支持",
+      "evidence": "docs/test-evidence/rcon-test-results-1.1.0.txt"
+    },
+    {
+      "key": "twice_fall",
+      "command": "2 x minecraft:fall (control)",
+      "before": 20.0,
+      "after": 15.0,
+      "note_en": "VANILLA COOLDOWN KEPT",
+      "note_zh": "原版无敌帧仍有效",
+      "evidence": "docs/test-evidence/rcon-test-results-1.1.0.txt"
+    }
+  ],
+  "config_checks": {
+    "post_hit_invulnerability_ticks_20": {
+      "twice_player_attack": 10.16,
+      "player_attack_then_fall": 15.08
+    },
+    "affect_all_damage_true": {
+      "twice_fall": 10.0,
+      "player_attack_then_fall": 10.08
+    }
+  },
+  "jni_harness": "docs/test-evidence/jni-harness-output.txt"
+}

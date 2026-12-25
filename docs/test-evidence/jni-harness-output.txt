@@ -1,0 +1,9 @@
+﻿ABI=10000
+tacz:bullet -> r=0 invulnerableTime=0
+tacz:bullet_ignore_armor -> r=0 invulnerableTime=0
+minecraft:fall (scope=melee+tacz) -> r=-1 invulnerableTime=20
+player_attack on player -> r=5 invulnerableTime=0
+player_attack on player without FLAG_AFFECT_PLAYERS -> r=-1 invulnerableTime=20
+minecraft:fall (all damage) -> r=0 invulnerableTime=0
+JNI_HARNESS_OK
+

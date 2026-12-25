@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+issueTrackerURL="https://github.com/deng-bo-tao/NoInvincibilityFrames-NeoForge-1.21.1/issues"
+displayURL="https://github.com/deng-bo-tao/NoInvincibilityFrames-NeoForge-1.21.1"
+
+[[mods]]
+modId="noinvincibilityframes"
+version="1.1.0"
+displayName="No Invincibility Frames"
+authors="deng-bo-tao"
+logoFile="assets/noinvincibilityframes/icon.png"
+description='''No Invincibility Frames (无无敌帧) — cancel hurt invulnerability frames on Minecraft 1.21.1 / NeoForge 21.1.268.
+
+Rust native core (cdylib + JNI) makes the rule decision and clears the target's invulnerableTime; the thin Java layer registers NeoForge's event, ModConfigSpec and the built-in Mods screen config UI.
+
+By default, player melee (minecraft:player_attack) and TACZ gun hits (all tacz:bullet* damage types) ignore existing hurt cooldown and leave no invulnerability frames. Everything is configurable from Mods -> No Invincibility Frames -> Config.
+
+中文：无无敌帧 — 取消 Minecraft 1.21.1 / NeoForge 21.1.268 的受击无敌帧；Rust 原生核心 + JNI；配置入口：模组 → No Invincibility Frames → 配置。'''
+
+[[dependencies.noinvincibilityframes]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.268,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.noinvincibilityframes]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.21.2)"
+    ordering="NONE"
+    side="BOTH"

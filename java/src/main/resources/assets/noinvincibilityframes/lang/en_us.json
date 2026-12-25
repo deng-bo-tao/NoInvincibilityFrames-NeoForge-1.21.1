@@ -1,0 +1,16 @@
+{
+  "noinvincibilityframes.configuration.title": "No Invincibility Frames Configuration",
+  "noinvincibilityframes.configuration.common": "General",
+  "noinvincibilityframes.configuration.enabled": "Enable No Invincibility Frames",
+  "noinvincibilityframes.configuration.enabled.tooltip": "Master switch. When enabled, selected damage sources bypass existing invulnerability frames and leave the configured post-hit cooldown.",
+  "noinvincibilityframes.configuration.affectPlayerAttack": "Cancel for player / melee attacks",
+  "noinvincibilityframes.configuration.affectPlayerAttack.tooltip": "Matches minecraft:player_attack (player melee and player-attributed attacks).",
+  "noinvincibilityframes.configuration.affectTaczGuns": "Cancel for TACZ guns",
+  "noinvincibilityframes.configuration.affectTaczGuns.tooltip": "Matches all TACZ bullet damage types (tacz:bullet*), including armor-piercing and void variants.",
+  "noinvincibilityframes.configuration.affectAllDamage": "Cancel for all damage (overrides scope)",
+  "noinvincibilityframes.configuration.affectAllDamage.tooltip": "If enabled, every damage source matches: mobs, fire, fall damage, other mods and so on. This overrides the two scope switches above.",
+  "noinvincibilityframes.configuration.affectPlayers": "Also affect player targets",
+  "noinvincibilityframes.configuration.affectPlayers.tooltip": "When disabled, damage dealt to players keeps the vanilla hurt cooldown; mobs are still affected.",
+  "noinvincibilityframes.configuration.postHitInvulnerabilityTicks": "Post-hit invulnerability ticks",
+  "noinvincibilityframes.configuration.postHitInvulnerabilityTicks.tooltip": "Ticks of invulnerability left for other damage after a matched hit. 0 = completely cancel (default). Range 0..20. Selected damage sources themselves always bypass existing cooldown."
+}

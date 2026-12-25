@@ -1,0 +1,16 @@
+{
+  "noinvincibilityframes.configuration.title": "无无敌帧配置",
+  "noinvincibilityframes.configuration.common": "通用",
+  "noinvincibilityframes.configuration.enabled": "启用无无敌帧",
+  "noinvincibilityframes.configuration.enabled.tooltip": "总开关。启用的伤害来源会无视已有的受击无敌帧，并在命中后留下配置的无敌帧 tick 数。",
+  "noinvincibilityframes.configuration.affectPlayerAttack": "玩家近战 / 玩家攻击取消无敌帧",
+  "noinvincibilityframes.configuration.affectPlayerAttack.tooltip": "匹配 minecraft:player_attack（玩家近战等玩家归属攻击）。",
+  "noinvincibilityframes.configuration.affectTaczGuns": "TACZ 枪械取消无敌帧",
+  "noinvincibilityframes.configuration.affectTaczGuns.tooltip": "匹配全部 TACZ 子弹伤害类型（tacz:bullet*），包括穿甲和虚空伤害变体。",
+  "noinvincibilityframes.configuration.affectAllDamage": "所有伤害都取消无敌帧（覆盖上面的范围）",
+  "noinvincibilityframes.configuration.affectAllDamage.tooltip": "开启后所有伤害来源都匹配：生物、火焰、摔落、其他模组等；会覆盖上面的玩家近战 / TACZ 两项。",
+  "noinvincibilityframes.configuration.affectPlayers": "对玩家目标同样生效",
+  "noinvincibilityframes.configuration.affectPlayers.tooltip": "关闭后，对玩家造成的伤害保留原版受击冷却；对生物仍然生效。",
+  "noinvincibilityframes.configuration.postHitInvulnerabilityTicks": "命中后保留的无敌帧 tick 数",
+  "noinvincibilityframes.configuration.postHitInvulnerabilityTicks.tooltip": "匹配的伤害命中后，目标留给其他伤害的无敌帧 tick 数。0 = 完全取消（默认）；范围 0..20。被选中的伤害来源本身始终无视已有冷却。"
+}
